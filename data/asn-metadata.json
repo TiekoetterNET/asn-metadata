@@ -2780,6 +2780,16 @@
     "last_attempt": "2026-12-07T13:28:33Z",
     "last_success": "2026-12-07T13:28:33Z"
   },
+  "212513": {
+    "as_name": "OSNET-TELEKOM",
+    "org_name": "Osnet Telekomunikasyon Dis Ticaret Limited Sirketi",
+    "country": "TR",
+    "country_name": "Türkiye",
+    "flag": "🇹🇷",
+    "source": "whois",
+    "last_attempt": "2026-12-13T14:46:41Z",
+    "last_success": "2026-12-13T14:46:41Z"
+  },
   "212518": {
     "as_name": "RBMNET-AS",
     "org_name": "Robin Boucquet",
