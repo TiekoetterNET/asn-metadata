@@ -1469,6 +1469,16 @@
     "last_attempt": "2026-12-21T10:36:26Z",
     "last_success": "2026-12-21T10:36:26Z"
   },
+  "199763": {
+    "as_name": "PCELA-AS",
+    "org_name": "Piotr Chrzanowski",
+    "country": "PL",
+    "country_name": "Poland",
+    "flag": "🇵🇱",
+    "source": "whois",
+    "last_attempt": "2026-12-24T10:44:37Z",
+    "last_success": "2026-12-24T10:44:37Z"
+  },
   "199918": {
     "as_name": "WARPNET",
     "org_name": "Wilton Arthur Poth",
@@ -3730,6 +3740,16 @@
     "source": "whois",
     "last_attempt": "2026-12-21T10:37:55Z",
     "last_success": "2026-12-21T10:37:55Z"
+  },
+  "218294": {
+    "as_name": "MERIDIAN-BACKBONE",
+    "org_name": "Brian Henry",
+    "country": "GB",
+    "country_name": "United Kingdom",
+    "flag": "🇬🇧",
+    "source": "whois",
+    "last_attempt": "2026-12-24T10:44:38Z",
+    "last_success": "2026-12-24T10:44:38Z"
   },
   "218330": {
     "as_name": "AA-AS",
